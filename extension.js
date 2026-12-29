@@ -134,7 +134,7 @@ class LogoMenuMenuButton extends PanelMenu.Button {
             this.menu?.toggle();
             return Clutter.EVENT_STOP;
         }
-        return super.vfunc_event(event);
+        return Clutter.EVENT_PROPAGATE;
     }
 
     _aboutThisDistro() {
